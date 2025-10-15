@@ -1,0 +1,178 @@
+body{
+    box-sizing: border-box;
+    top: 0;
+    padding: 0;
+    margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+main{
+  /* border: 1px solid black; */
+  min-height: 90vh;
+  background-image: url("Images/bg.png");
+
+}
+
+header {
+  background-color: #222;
+  color: white;
+  padding: 6rem 2rem;
+ 
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px;
+  /* border: 1px solid black; */
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 8rem;
+  margin-right: 20px;
+}
+
+.nav-links a {
+    color: rgb(255, 255, 255);
+  text-decoration: none;
+  padding: 5px; /* set a base padding so it doesn't jump on hover */
+  border-radius: 4px; /* optional: makes the hover background softer */
+  transition: all 0.3s ease; /* smooth transition for all changes */
+}
+
+.nav-links a:hover {
+ color: #241ae0;
+  background-color: white;
+}
+
+.container {
+  position: relative;       
+  width: 100%;
+  height: 100vh;            
+  background-color: #222;   
+}
+
+
+.main-container{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 70vh;
+    /* border: 1px solid black; */
+    /* background-color: tomato; */
+    
+ 
+    .right-container{
+     width: 100%;
+     margin-left: auto;
+     margin-right: auto;
+    /* border: 1px solid black; */
+
+
+     h2{
+        margin-left: 10px;
+        font-size: 100pt;
+        text-align: center;
+        align-items: center;
+        color: rgba(240, 255, 255, 0.511);
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-shadow: 0 0 5px rgba(255,255,255,0.5),
+             0 0 10px rgba(255,255,255,0.8),
+             0 0 20px rgba(255,255,255,0.6);
+
+     }
+ 
+     }
+     .left-container{
+       width: 100%;
+     margin-left: auto;
+     margin-right: auto;
+    /* border: 1px solid black; */
+
+
+     h2{
+        margin-left: 10px;
+        font-size: 100pt;
+        text-align: center;
+        text-shadow: 0 0 5px rgba(255,255,255,0.5),
+             0 0 10px rgba(255,255,255,0.8),
+             0 0 20px rgba(255,255,255,0.6);
+        color: rgba(240, 255, 255, 0.511);
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     }
+ 
+     }
+
+}
+
+.main-container {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+}
+
+.right-container {
+z-index: 0;
+  top: 0;
+  left: 0;
+  width: 110%;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.1s linear;
+}
+.left-container {
+z-index: 0;
+  top: 0;
+  left: 0;
+  width: 110%; 
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.1s linear;
+
+}
+
+ .img-container {
+   position: relative;
+  height: 120vh;
+  overflow: hidden;
+}
+
+.home-img {
+     position: absolute;
+  top:55%;
+  left: 50%;
+  z-index:59;
+  transform: translate(-50%, -50%);
+  transition: transform 0.1s ease-out;
+  width: 50vw; /* adjust as needed */
+  height: auto; /* keeps proportions */
+   /* filter: drop-shadow(0 4px 6px rgba(0,0,0,0.3))
+        drop-shadow(0 2px 4px rgba(0,0,0,0.2)); */
+} 
+.about-container{
+    min-height: 80vh;
+    background-color: white;
+    top: 0;
+    margin: 0;
+    padding: 0;
+    border: 1px solid rgb(255, 255, 255);
+}
+
